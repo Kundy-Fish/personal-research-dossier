@@ -1,0 +1,2 @@
+{"from": "SRC-0004", "to": "SRC-0003", "rel": "complements", "status": "human-confirmed", "rationale": "Both detect contamination without training data: instance-level guided completion vs ordering-based statistical test.", "created_at": "2026-11-27T09:00:00-08:00"}
+{"from": "SRC-0002", "to": "SRC-0001", "rel": "complements", "status": "human-confirmed", "rationale": "HELM includes MMLU among its core scenarios and adds metrics beyond accuracy.", "created_at": "2026-11-27T09:00:00-08:00"}
