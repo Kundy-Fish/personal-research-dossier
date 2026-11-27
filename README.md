@@ -1,8 +1,8 @@
-# Research Evidence Pack
+# Personal Research Dossier
 
 **A personal, portable, continuously growing research evidence package that you own.**
 
-Research Evidence Pack (also called a *Research Core* or *personal research dossier*) turns your scattered reading, notes, experiments and AI conversations into one structured, portable package of research evidence. It is not a one-off AI summary and not just another reference library: it is a living record of what you know, why you believe it, and where the evidence came from, which you can carry between tools and AI agents.
+Personal Research Dossier (also called a *Research Core* or *research evidence pack*) turns your scattered reading, notes, experiments and AI conversations into one structured, portable package of research evidence. It is not a one-off AI summary and not just another reference library: it is a living record of what you know, why you believe it, and where the evidence came from, which you can carry between tools and AI agents.
 
 ## Why
 
@@ -10,7 +10,7 @@ Research Evidence Pack (also called a *Research Core* or *personal research doss
 - AI assistants forget context between sessions and tools, so you re-explain your work again and again.
 - Existing tools lock your knowledge into one platform.
 
-Research Evidence Pack gives you a single, user-owned source of truth that any agent or tool can read.
+Personal Research Dossier gives you a single, user-owned source of truth that any agent or tool can read.
 
 ## Core concepts
 
