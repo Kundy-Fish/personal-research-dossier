@@ -1,0 +1,21 @@
+schema_version: "0.1.0"
+namespaces:
+  type:
+    policy: controlled
+    values: [claim, evidence, source, question, decision, experiment, note, dossier]
+  status:
+    policy: controlled
+    values: [draft, active, settled, contested, deprecated, open, blocked, archived]
+  confidence:
+    policy: controlled
+    values: [high, medium, low, contested]
+  source-type:
+    policy: controlled
+    values: [paper, preprint, book, dataset, web, code, experiment, conversation, note, first-hand]
+  shelf:
+    policy: controlled
+    values: [library, casual]
+    note: "Demo extension: right swipe = library (used for connections and the identity line); left swipe = casual reading (kept, not used until promoted)."
+  topic:   { policy: free, suggested: [llm-eval, benchmark, benchmark-leakage, construct-validity] }
+  method:  { policy: free, suggested: [ablation, contamination-check] }
+  project: { policy: free, suggested: [] }
