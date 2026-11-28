@@ -1,0 +1,17 @@
+schema_version: "0.1.0"
+pack_id: "prd_SEED0LLMEVALLEAKAGE00000001"
+title: "LLM evaluation & benchmark leakage (demo seed)"
+description: "Demo seed pack: four library papers on LLM benchmarks and test-set contamination."
+created_at: "2026-11-27T09:00:00-08:00"
+updated_at: "2026-11-27T09:00:00-08:00"
+created_by: "prd-demo seed"
+default_locale: "en"
+license: "CC0-1.0"
+id_prefix: ""
+id_counters: { dossier: 1, claim: 0, evidence: 0, source: 4, question: 1, decision: 0 }
+dossiers:
+  - id: DOS-0001
+    slug: llm-eval-leakage
+    path: dossiers/llm-eval-leakage/dossier.md
+    title: "Benchmark leakage in LLM evaluation"
+    updated_at: "2026-11-27T09:00:00-08:00"
